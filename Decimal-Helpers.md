@@ -1,0 +1,5 @@
+# HasDecimal
+
+# CalculateNumberPage
+
+# GetIntPart
